@@ -79,18 +79,19 @@ Custom objects and links will be created in Analysis Service as follow:
 
 <a name="objects"></a>
 ## List of custom objects
-
-ZEKE Event
-ZEKE Jobs
-ZEKE Section
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 2106007     |<img src="https://github.com/CAST-Extend/com.castsoftware.uc.zeke/blob/main/Configuration/Languages/ZEKE/res/ZEKEEvent.ico" alt="ZEKE Event" width="32" height="32"> |ZEKE Event        |
+| 2106008     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.zeke/blob/main/Configuration/Languages/ZEKE/res/ZEKEJob.ico" alt="ZEKE Jobs" width="32" height="32">  |ZEKE Job      |
+| 2106008     | <img src="https://github.com/CAST-Extend/com.castsoftware.uc.zeke/blob/main/Configuration/Languages/ZEKE/res/ZEKESection.ICO" alt="ZEKE Section" width="32" height="32">  |ZEKE Section    |
 
 <a name="links"></a>
 ## List of links created by the extension   
 | link type       | Caller type      | Callee type     | Detection pattern (as of v1.0.0)                                | 
 | ----------------|:-----------------|:----------------|:----------------------------------------------------------------|
-| referLink       | ZEKE Event       | ZEKE job        |                                                                 |
+| referLink       | ZEKE Event       | ZEKE Job        |                                                                 |
 | fireLink        | ZEKE Event       | ZEKE Event      |                                                                 |
-| callLink        | ZEKE job         | JCL Job         |                                                                 |
+| callLink        | ZEKE Job         | JCL Job         |                                                                 |
 
 
 <a name="graphical"></a>
